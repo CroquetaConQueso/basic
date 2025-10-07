@@ -1,0 +1,68 @@
+# --- Java / Maven ---
+target/
+*.class
+*.log
+*.ctxt
+hs_err_pid*
+replay_pid*
+
+# Maven wrapper (si lo usas, NO ignores .mvn/wrapper)
+!.mvn/wrapper/maven-wrapper.jar
+# Si no usas wrapper, ignora:
+.mvn/
+mvnw
+mvnw.cmd
+
+# --- JavaFX / jlink / moditect artefactos ---
+jlink-image/
+modules/
+*.jmod
+*.jpackage/
+
+# --- IDEs ---
+# IntelliJ / IDEA
+.idea/
+*.iml
+out/
+
+# VS Code
+.vscode/
+.history/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# --- SO ---
+.DS_Store
+Thumbs.db
+
+# --- Node (si haces web SPA dentro del repo) ---
+node_modules/
+dist/
+build/
+
+# --- Python (IA opcional: FastAPI/OpenCV) ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+.env.*
+
+# --- Archivos sensibles / temporales ---
+*.secret
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+*.crt
+
+# --- Tests / cobertura (si aplicas) ---
+.coverage
+coverage/
+*.exec
